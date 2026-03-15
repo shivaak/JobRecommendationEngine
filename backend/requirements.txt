@@ -1,0 +1,10 @@
+flask
+flask-cors
+flask-jwt-extended
+flask-sqlalchemy
+sentence-transformers
+PyPDF2
+numpy
+scikit-learn
+requests
+pytest

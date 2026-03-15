@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# Virtual environment
+backend/venv/
+venv/
+.venv/
+
+# SQLite database
+backend/instance/
+*.db
+
+# Uploaded files
+backend/uploads/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sentence-transformer model cache
+.cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
+
+# Vite
+*.local
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
